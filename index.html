@@ -22,8 +22,8 @@
             </svg>
           </button>
           <div class="header-copy">
-            <h1>Configuration Assistant</h1>
-            <p>Powered by ViewBuddy AI</p>
+            <p class="eyebrow">Powered by</p>
+            <h1>ViewBuddy AI</h1>
           </div>
           <button class="icon-button" aria-label="Close">
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -34,14 +34,14 @@
 
         <main class="content">
           <section class="hero-card">
-            <div class="hero-badge">
-              <span>AI</span>
+            <div class="hero-orb">
+              <span>✦</span>
             </div>
-            <h2>Start a conversation</h2>
-            <p>Type a question or request, then click Send.</p>
+            <h2>Configuration Assistant</h2>
+            <p>Ask anything about your setup and get guided help without leaving the flow.</p>
           </section>
 
-          <section class="reference-row">
+          <section class="reference-bar">
             <div class="reference-pill">
               <span class="reference-dot"></span>
               <span>Referencing <strong>Configuration</strong> (all apps)</span>
@@ -50,16 +50,16 @@
           </section>
 
           <section class="suggestion-stack">
-            <article class="suggestion-card">
+            <article class="suggestion-card active">
               <div class="suggestion-icon">✦</div>
-              <div>
+              <div class="suggestion-content">
                 <h3>Ask about your setup</h3>
                 <p>Review configuration options and app behavior.</p>
               </div>
             </article>
             <article class="suggestion-card">
               <div class="suggestion-icon">↗</div>
-              <div>
+              <div class="suggestion-content">
                 <h3>Get guided help</h3>
                 <p>Find the right next step without leaving the flow.</p>
               </div>
@@ -68,10 +68,10 @@
         </main>
 
         <footer class="composer">
-          <div class="input-pill">
-            <span>Enter message.</span>
-            <button class="send-button">Send</button>
-          </div>
+          <label class="input-pill">
+            <input class="composer-input" type="text" placeholder="Enter message" aria-label="Message" />
+            <button class="send-button" type="button">Send</button>
+          </label>
         </footer>
       </div>
     </div>
