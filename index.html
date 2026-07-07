@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Configuration Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <button class="icon-button" aria-label="Go back">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 18 9 12l6-6" />
+            </svg>
+          </button>
+          <div class="header-copy">
+            <h1>Configuration Assistant</h1>
+            <p>Powered by ViewBuddy AI</p>
+          </div>
+          <button class="icon-button" aria-label="Close">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 6 18 18M18 6 6 18" />
+            </svg>
+          </button>
+        </header>
+
+        <main class="content">
+          <section class="hero-card">
+            <div class="hero-badge">
+              <span>AI</span>
+            </div>
+            <h2>Start a conversation</h2>
+            <p>Type a question or request, then click Send.</p>
+          </section>
+
+          <section class="reference-row">
+            <div class="reference-pill">
+              <span class="reference-dot"></span>
+              <span>Referencing <strong>Configuration</strong> (all apps)</span>
+            </div>
+            <button class="ghost-button">Add reference</button>
+          </section>
+
+          <section class="suggestion-stack">
+            <article class="suggestion-card">
+              <div class="suggestion-icon">✦</div>
+              <div>
+                <h3>Ask about your setup</h3>
+                <p>Review configuration options and app behavior.</p>
+              </div>
+            </article>
+            <article class="suggestion-card">
+              <div class="suggestion-icon">↗</div>
+              <div>
+                <h3>Get guided help</h3>
+                <p>Find the right next step without leaving the flow.</p>
+              </div>
+            </article>
+          </section>
+        </main>
+
+        <footer class="composer">
+          <div class="input-pill">
+            <span>Enter message.</span>
+            <button class="send-button">Send</button>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+    <script src="script.js"></script>
+  </body>
+</html>
